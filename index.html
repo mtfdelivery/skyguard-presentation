@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyGuard - Autonomous Security Drone Presentation</title>
+  
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Progress Bar -->
+  <div id="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+
+  <!-- Master Stage & 16:9 Scaled Viewport Container -->
+  <main id="presentation-viewport">
+    <div id="slides-stage">
+
+      <!-- ==========================================
+           SLIDE 1: COVER
+           ========================================== -->
+      <section class="slide active-slide" id="slide-1" data-slide="1">
+        <div class="slide-inner cover-layout">
+          <div class="cover-content">
+            <div class="badge-tag anim-elem">
+              <span class="badge-dot"></span>
+              BUSINESS CREATION EXAM · AII 31-2
+            </div>
+            <h1 class="brand-title anim-elem">SkyGuard</h1>
+            <p class="brand-tagline anim-elem">A compact security drone with an onboard camera</p>
+            
+            <div class="cover-divider anim-elem"></div>
+            
+            <div class="exam-meta-box anim-elem">
+              <div class="meta-row">
+                <span class="meta-label">Module:</span>
+                <span class="meta-value">Création d'entreprise (Ben Othman)</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Project Team:</span>
+                <span class="meta-value editable-team" id="team-members" title="Click to edit group members">
+                  Mustapha Merkich
+                </span>
+              </div>
+            </div>
+
+            <div class="cover-action-hint anim-elem">
+              <span class="key-pill">Space</span> or <span class="key-pill">→</span> start
+              <span class="hint-sep">·</span>
+              <span class="key-pill">N</span> notes
+              <span class="hint-sep">·</span>
+              <span class="key-pill">+</span> / <span class="key-pill">-</span> zoom
+            </div>
+          </div>
+
+          <div class="cover-visual anim-elem">
+            <div class="drone-canvas-wrapper">
+              <div class="hero-image-container">
+                <img src="assets/image-1-1.png" alt="SkyGuard Security Drone" class="hero-drone-photo" id="hero-drone">
+                <div class="hero-radar-pulse"></div>
+                <div class="scan-beam-visual"></div>
+              </div>
+              
+              <!-- Floating Telemetry Pills with Motion -->
+              <div class="hud-pill hud-pill-top">
+                <span class="hud-indicator-dot green"></span>
+                <span>SYSTEM: ARMED · AUTONOMOUS PATROL</span>
+              </div>
+              <div class="hud-pill hud-pill-bottom">
+                <span class="hud-indicator-dot amber"></span>
+                <span>OPTICAL NIGHT VISION · 1080p HD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 2: PRESENTATION OUTLINE (PLAN)
+           ========================================== -->
+      <section class="slide" id="slide-2" data-slide="2">
+        <div class="slide-inner plan-diagram-layout">
+
+          <!-- Left: Big Circle -->
+          <div class="plan-circle-side anim-elem">
+            <div class="plan-outer-ring">
+              <div class="plan-inner-circle">
+                <span class="plan-circle-label">P&nbsp;L&nbsp;A&nbsp;N</span>
+              </div>
+            </div>
+
+            <!-- SVG arc connector from circle edge to dots -->
+            <svg class="plan-arc-svg" viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Arc along right half of circle -->
+              <path d="M 200 60 A 160 160 0 0 1 200 420" stroke="#14304F" stroke-width="1.5" stroke-dasharray="6 5" fill="none" opacity="0.35"/>
+              <!-- Horizontal dashed lines to dots -->
+              <line x1="200" y1="96"  x2="295" y2="96"  stroke="#14304F" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.4"/>
+              <line x1="200" y1="192" x2="295" y2="192" stroke="#14304F" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.4"/>
+              <line x1="200" y1="288" x2="295" y2="288" stroke="#14304F" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.4"/>
+              <!-- Small filled dots at arc-to-line junctions -->
+              <circle cx="200" cy="96"  r="6" fill="#E8920C"/>
+              <circle cx="200" cy="192" r="6" fill="#E8920C"/>
+              <circle cx="200" cy="288" r="6" fill="#E8920C"/>
+              <!-- Small arrow dots at end of horizontal lines -->
+              <circle cx="295" cy="96"  r="5" fill="#14304F" opacity="0.5"/>
+              <circle cx="295" cy="192" r="5" fill="#14304F" opacity="0.5"/>
+              <circle cx="295" cy="288" r="5" fill="#14304F" opacity="0.5"/>
+            </svg>
+          </div>
+
+          <!-- Right: Numbered Items -->
+          <div class="plan-items-side">
+            <div class="plan-diagram-item anim-elem" data-target-slide="3" title="Click to jump to Part I">
+              <div class="plan-num-badge">1</div>
+              <div class="plan-item-text">
+                <div class="plan-item-title">THE PROJECT</div>
+                <div class="plan-item-sub">Concept · Innovation · Kit · Live Demos</div>
+                <div class="plan-item-slides">SLIDES 03 – 08</div>
+              </div>
+            </div>
+
+            <div class="plan-diagram-item anim-elem" data-target-slide="9" title="Click to jump to Part II">
+              <div class="plan-num-badge">2</div>
+              <div class="plan-item-text">
+                <div class="plan-item-title">COMMERCIAL STUDY</div>
+                <div class="plan-item-sub">Market · Positioning · 4P Strategy · Forecast</div>
+                <div class="plan-item-slides">SLIDES 09 – 15</div>
+              </div>
+            </div>
+
+            <div class="plan-diagram-item anim-elem" data-target-slide="16" title="Click to jump to Part III">
+              <div class="plan-num-badge">3</div>
+              <div class="plan-item-text">
+                <div class="plan-item-title">FINANCING &amp; OUTLOOK</div>
+                <div class="plan-item-sub">Budget · Capital Structure · Milestones</div>
+                <div class="plan-item-slides">SLIDES 16 – 20</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 3: PART I · THE CONCEPT (WHAT IS SKYGUARD?)
+           ========================================== -->
+      <section class="slide" id="slide-3" data-slide="3">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · THE CONCEPT</div>
+            <h2 class="slide-title anim-elem">SkyGuard: The Autonomous Security Drone</h2>
+            <p class="slide-subtitle anim-elem">Automated aerial surveillance tailored for commercial, industrial, and rural facilities</p>
+          </header>
+
+          <div class="single-card-showcase anim-elem">
+            <div class="concept-split-layout">
+              <div class="concept-text-side">
+                <div class="focus-point">
+                  <div class="focus-number">1</div>
+                  <div class="focus-content">
+                    <h3>Compact Autonomous Quadcopter</h3>
+                    <p>Lightweight, weather-resistant security drone equipped with an onboard camera and optical gimbal.</p>
+                  </div>
+                </div>
+
+                <div class="focus-point">
+                  <div class="focus-number">2</div>
+                  <div class="focus-content">
+                    <h3>Programmed Aerial Route Patrols</h3>
+                    <p>Flies pre-scheduled waypoint missions automatically along perimeters without requiring a pilot.</p>
+                  </div>
+                </div>
+
+                <div class="focus-point">
+                  <div class="focus-number">3</div>
+                  <div class="focus-content">
+                    <h3>Real-Time Mobile Video Alerts</h3>
+                    <p>Detects movement, films intrusions in HD, and streams instant video proof to the owner's mobile app.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="concept-visual-side">
+                <div class="image-with-badge-container">
+                  <img src="assets/drone-frame-5.jpg" alt="SkyGuard Flight Patrol" class="showcase-photo">
+                  <div class="floating-img-badge">
+                    <span class="pulse-ring"></span>
+                    <span>ACTIVE WAYPOINT PATROL</span>
+                  </div>
+                </div>
+                <div class="visual-caption">Automated aerial patrol eliminating perimeter vulnerabilities</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 4: PART I · THE SECURITY PROBLEM
+           ========================================== -->
+      <section class="slide" id="slide-4" data-slide="4">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · THE PROBLEM</div>
+            <h2 class="slide-title anim-elem">Costly Vulnerabilities in Perimeter Security</h2>
+            <p class="slide-subtitle anim-elem">Why existing surveillance methods leave facilities exposed to severe losses</p>
+          </header>
+
+          <div class="single-card-showcase anim-elem">
+            <div class="problem-triplet-layout">
+              <div class="problem-col">
+                <div class="prob-icon-wrap">
+                  <span class="prob-icon">🚨</span>
+                </div>
+                <h3>Recurrent Theft & Losses</h3>
+                <p>Severe intrusion losses in warehouses, agricultural farms, and retail shops that drain business profits.</p>
+              </div>
+
+              <div class="prob-divider"></div>
+
+              <div class="problem-col">
+                <div class="prob-icon-wrap">
+                  <span class="prob-icon">📹</span>
+                </div>
+                <h3>Static Camera Blind Spots</h3>
+                <p>Fixed CCTV cameras have narrow, predictable angles. Intruders easily memorize and bypass blind zones.</p>
+              </div>
+
+              <div class="prob-divider"></div>
+
+              <div class="problem-col">
+                <div class="prob-icon-wrap">
+                  <span class="prob-icon">👮</span>
+                </div>
+                <h3>Heavy Guarding Payroll</h3>
+                <p>Private guards cost over 1,500 TND per month with persistent risks of nocturnal drowsiness and fatigue.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 5: PART I · THE MARKET NEED
+           ========================================== -->
+      <section class="slide" id="slide-5" data-slide="5">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · THE MARKET NEED</div>
+            <h2 class="slide-title anim-elem">Affordable Mobile Surveillance with Video Proof</h2>
+            <p class="slide-subtitle anim-elem">Delivering dynamic visual verification to eliminate security blind spots</p>
+          </header>
+
+          <div class="single-card-showcase anim-elem">
+            <div class="need-split-showcase">
+              <div class="need-list-col">
+                <div class="need-card-item">
+                  <div class="need-check-icon">✓</div>
+                  <div>
+                    <h3>Dynamic Aerial Mobility</h3>
+                    <p>A roving aerial patrol systematically audits fences and blind spots that fixed cameras cannot see.</p>
+                  </div>
+                </div>
+
+                <div class="need-card-item">
+                  <div class="need-check-icon">✓</div>
+                  <div>
+                    <h3>Immediate Verified Video Proof</h3>
+                    <p>Pushes a live HD video clip to the owner's phone in &lt; 3 seconds for instant police intervention.</p>
+                  </div>
+                </div>
+
+                <div class="need-card-item">
+                  <div class="need-check-icon">✓</div>
+                  <div>
+                    <h3>Accessible Local Turnkey Solution</h3>
+                    <p>Five times cheaper than foreign systems, with full local installation, training, and warranty in Tunisia.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="need-visual-col">
+                <div class="image-with-badge-container">
+                  <img src="assets/drone-frame-3.jpg" alt="Aerial Surveillance Patrol" class="showcase-photo">
+                  <div class="floating-img-badge live">
+                    <span class="hud-status-dot"></span>
+                    <span>100% VISUAL PERIMETER AUDIT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 6: PART I · THE SOLUTION & INDOOR VIDEO (MOVED HERE)
+           ========================================== -->
+      <section class="slide" id="slide-6" data-slide="6">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · THE SOLUTION</div>
+            <h2 class="slide-title anim-elem">Turnkey Kit & Real-Time Indoor Demonstration</h2>
+            <p class="slide-subtitle anim-elem">The complete 3-in-1 hardware kit paired with live mobile app video streaming</p>
+          </header>
+
+          <div class="solution-video-split-layout">
+            <!-- Left Side: Turnkey 3-in-1 Kit Overview with Photo -->
+            <div class="card amber-top anim-elem solution-kit-card">
+              <div class="kit-header-row">
+                <div>
+                  <div class="card-badge">THE PRODUCT KIT</div>
+                  <h3 class="card-title" style="margin-bottom: 6px;">Turnkey 3-in-1 Ecosystem</h3>
+                </div>
+                <span class="turnkey-tag">DEPLOY IN 24H</span>
+              </div>
+
+              <div class="kit-media-preview-banner">
+                <img src="assets/image-3-1.png" alt="SkyGuard Turnkey Kit" class="kit-banner-photo">
+              </div>
+
+              <div class="kit-components-list">
+                <div class="kit-comp-item">
+                  <span class="comp-badge">1</span>
+                  <div>
+                    <strong>Security Drone:</strong> HD night-vision optical gimbal & obstacle sensors.
+                  </div>
+                </div>
+                <div class="kit-comp-item">
+                  <span class="comp-badge">2</span>
+                  <div>
+                    <strong>Charging Dock:</strong> Weatherproof automated ground station for wireless recharge.
+                  </div>
+                </div>
+                <div class="kit-comp-item">
+                  <span class="comp-badge">3</span>
+                  <div>
+                    <strong>Mobile App:</strong> Mission flight planner, live HD feed, and intrusion push alerts.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: Mobile App Video Player (Moved from former Slide 8) -->
+            <div class="mobile-feed-showcase anim-elem">
+              <div class="mobile-feed-wrapper">
+                <div class="feed-hud-header">
+                  <div class="feed-status-group">
+                    <span class="feed-rec-dot"></span>
+                    <span class="feed-label">MOBILE APP · LIVE STREAM</span>
+                  </div>
+                  <div class="feed-badges">
+                    <span class="hud-tag">1080p HD</span>
+                    <a href="https://www.youtube.com/shorts/H_yuXIjFrno" target="_blank" rel="noopener" class="youtube-direct-btn" title="Open YouTube Short">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                      <span>Short ↗</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="mobile-video-screen">
+                  <video id="explainer-video-player" controls autoplay muted loop playsinline poster="assets/explainer-poster.jpg">
+                    <source src="assets/skyguard-explainer.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                  </video>
+                </div>
+
+                <div class="feed-hud-footer">
+                  <span>INDOOR AUTONOMOUS RECON</span>
+                  <span>RECORDING EVERYTHING INSIDE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 7: PART I · INNOVATION & ADDED VALUE
+           ========================================== -->
+      <section class="slide" id="slide-7" data-slide="7">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · INNOVATION & VALUE</div>
+            <h2 class="slide-title anim-elem">Technological Innovation & Added Value</h2>
+            <p class="slide-subtitle anim-elem">Combining autonomous artificial intelligence with local responsiveness in Tunisia</p>
+          </header>
+
+          <div class="cards-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="card amber-top anim-elem innovation-photo-card">
+              <div class="card-badge">INNOVATION</div>
+              <h3 class="card-title">Automated AI Autonomy</h3>
+              <div class="card-inline-image">
+                <img src="assets/drone-frame-4.jpg" alt="AI Target Locking" class="card-photo-img">
+              </div>
+              <ul class="clean-bullet-list">
+                <li><strong>Automatic Patrols:</strong> Pre-programmed flights without pilot intervention.</li>
+                <li><strong>Motion Detection:</strong> Onboard AI vision filters animal motion to prevent false alarms.</li>
+                <li><strong>Instant Video Alerts:</strong> Push alerts arrive on smartphone in &lt; 3 seconds.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem innovation-photo-card">
+              <div class="card-badge">ADDED VALUE</div>
+              <h3 class="card-title">Local Market Advantage</h3>
+              <div class="card-inline-image">
+                <img src="assets/drone-dock.jpg" alt="Local Ground Station Assembly" class="card-photo-img">
+              </div>
+              <ul class="clean-bullet-list">
+                <li><strong>Low Cost:</strong> 5x to 8x cheaper than foreign imported security drone systems.</li>
+                <li><strong>Simple Setup:</strong> Plug & play installation without heavy trenching or wiring.</li>
+                <li><strong>Local Support:</strong> 100% Tunisian assembly, available spare parts, and fast warranty.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 8: PART I · OUTDOOR FLIGHT MISSION (VIDEO)
+           ========================================== -->
+      <section class="slide" id="slide-8" data-slide="8">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART I · SYSTEM IN ACTION</div>
+            <h2 class="slide-title anim-elem">Live Autonomous Flight Demonstration</h2>
+            <p class="slide-subtitle anim-elem">Autonomous takeoff, perimeter waypoint patrol, obstacle avoidance, and precision docking</p>
+          </header>
+
+          <div class="video-showcase-container">
+            <!-- Left: Video Player -->
+            <div class="video-bezel-wrapper anim-elem">
+              <div class="video-hud-header">
+                <div class="hud-status-group">
+                  <span class="hud-status-dot"></span>
+                  <span class="hud-label">AUTONOMOUS FLIGHT DEMO</span>
+                </div>
+                <div class="hud-badges">
+                  <span class="hud-tag">1080p HD</span>
+                  <a href="https://youtu.be/slgQfogak7k" target="_blank" rel="noopener" class="youtube-direct-btn" title="Open video on YouTube">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    <span>YouTube ↗</span>
+                  </a>
+                </div>
+              </div>
+              
+              <div class="video-player-container">
+                <video id="demo-video-player" controls autoplay muted loop playsinline poster="assets/drone-frame-3.jpg">
+                  <source src="assets/skyguard-demo.mp4" type="video/mp4">
+                  Your browser does not support HTML5 video.
+                </video>
+              </div>
+
+              <div class="video-hud-footer">
+                <span>MISSION: AUTO-PATROL</span>
+                <span>STATUS: ACTIVE SCANNING</span>
+                <span>DOCK: ARMED</span>
+              </div>
+            </div>
+
+            <!-- Right: Clean Operational Sequence List with Real Photos -->
+            <div class="card amber-top anim-elem steps-clean-card">
+              <div class="card-badge">OPERATIONAL SEQUENCE</div>
+              <h3 class="card-title" style="margin-bottom: 20px;">How SkyGuard Operates</h3>
+              
+              <div class="clean-seq-list">
+                <div class="seq-item">
+                  <img src="assets/drone-frame-1.jpg" alt="Dock liftoff" class="seq-thumb">
+                  <div class="seq-text">
+                    <strong>1. Automated Dock Take-Off</strong>
+                    <span>Lifts off automatically at pre-scheduled patrol times without pilot.</span>
+                  </div>
+                </div>
+
+                <div class="seq-item">
+                  <img src="assets/drone-frame-3.jpg" alt="Aerial route" class="seq-thumb">
+                  <div class="seq-text">
+                    <strong>2. Programmed Aerial Route</strong>
+                    <span>Audits fence lines and blind spots along pre-mapped GPS waypoints.</span>
+                  </div>
+                </div>
+
+                <div class="seq-item">
+                  <img src="assets/drone-frame-4.jpg" alt="AI detection" class="seq-thumb">
+                  <div class="seq-text">
+                    <strong>3. AI Motion Detection & Alert</strong>
+                    <span>Detects human/vehicle intrusions and streams verified HD video clips to app.</span>
+                  </div>
+                </div>
+
+                <div class="seq-item">
+                  <img src="assets/drone-frame-7.jpg" alt="Self-docking" class="seq-thumb">
+                  <div class="seq-text">
+                    <strong>4. Precision Self-Docking</strong>
+                    <span>Returns to charging station automatically for wireless battery top-up.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 9: PART II · TARGET B2B CUSTOMER SEGMENTS
+           ========================================== -->
+      <section class="slide" id="slide-9" data-slide="9">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · TARGET MARKET</div>
+            <h2 class="slide-title anim-elem">Target B2B Customer Segments</h2>
+            <p class="slide-subtitle anim-elem">Focusing on businesses that suffer direct theft losses or high security payroll</p>
+          </header>
+
+          <div class="cards-grid grid-3">
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">SEGMENT 1</div>
+              <h3 class="card-title">SMEs & Warehouses</h3>
+              <div class="segment-icon-header">🏭 Logistics & Industry</div>
+              <ul class="clean-bullet-list">
+                <li><strong>Profile:</strong> Industrial zones and logistics platforms.</li>
+                <li><strong>Core Need:</strong> Protecting outdoor storage yards and depots at night.</li>
+                <li><strong>Pain Point:</strong> Severe inventory shrinkage and break-in losses.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">SEGMENT 2</div>
+              <h3 class="card-title">Agricultural Farms</h3>
+              <div class="segment-icon-header">🌾 Large Rural Estates</div>
+              <ul class="clean-bullet-list">
+                <li><strong>Profile:</strong> Large, isolated rural perimeters.</li>
+                <li><strong>Core Need:</strong> Wide-acreage automated mobile scanning.</li>
+                <li><strong>Pain Point:</strong> Recurrent theft of solar water pumps, livestock & tractors.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">SEGMENT 3</div>
+              <h3 class="card-title">Sensitive Commercial Sites</h3>
+              <div class="segment-icon-header">🏢 High-Footprint Facilities</div>
+              <ul class="clean-bullet-list">
+                <li><strong>Profile:</strong> Hotels, construction sites, factories & superstores.</li>
+                <li><strong>Core Need:</strong> Continuous deterrence across vast open facilities.</li>
+                <li><strong>Pain Point:</strong> Expensive, inefficient monthly guarding contracts.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 10: PART II · PHASED GEOGRAPHIC ROLLOUT
+           ========================================== -->
+      <section class="slide" id="slide-10" data-slide="10">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · GEOGRAPHIC STRATEGY</div>
+            <h2 class="slide-title anim-elem">Phased Geographic Rollout Plan</h2>
+            <p class="slide-subtitle anim-elem">Controlled commercial expansion targeting Tunisia's highest density industrial zones</p>
+          </header>
+
+          <div class="cards-grid grid-3">
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">YEAR 1 · LAUNCH</div>
+              <h3 class="card-title">Greater Tunis</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Target:</strong> High concentration of logistics hubs & industrial zones (Megrine, Ben Arous, Charguia).</li>
+                <li><strong>Goal:</strong> Direct B2B sales with live on-site twilight flight demonstrations.</li>
+                <li><strong>Advantage:</strong> Proximity to workshop for rapid installation and maintenance.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">YEAR 2 · EXPANSION</div>
+              <h3 class="card-title">Sousse & Sahel</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Target:</strong> Industrial manufacturing hubs, coastal hotels, and agricultural domains.</li>
+                <li><strong>Goal:</strong> Certified local security installer partnerships.</li>
+                <li><strong>Advantage:</strong> Fast-growing commercial market with high security demand.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">YEAR 3 · SCALE</div>
+              <h3 class="card-title">Sfax Industrial Hub</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Target:</strong> Heavy industrial factories, olive oil estates, and large manufacturing yards.</li>
+                <li><strong>Goal:</strong> Scale subscriber base and establish regional maintenance depot.</li>
+                <li><strong>Advantage:</strong> Tunisia's largest private commercial and industrial base.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 11: PART II · COMPETITION BENCHMARK
+           ========================================== -->
+      <section class="slide" id="slide-11" data-slide="11">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · COMPETITIVE ANALYSIS</div>
+            <h2 class="slide-title anim-elem">Direct & Indirect Competition Benchmark</h2>
+            <p class="slide-subtitle anim-elem">Comprehensive evaluation highlighting SkyGuard's decisive structural advantages</p>
+          </header>
+
+          <div class="card table-card anim-elem">
+            <table class="benchmark-table">
+              <thead>
+                <tr>
+                  <th style="width: 15%;">Type</th>
+                  <th style="width: 25%;">Existing Solution</th>
+                  <th style="width: 32%;">Key Weaknesses & Gaps</th>
+                  <th style="width: 28%;">SkyGuard Advantage</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="type-pill direct">Direct</span></td>
+                  <td><strong>Imported Security Drones</strong></td>
+                  <td class="text-danger">Exorbitant price (&gt;20k TND), distant after-sales, slow parts.</td>
+                  <td class="text-success"><strong>Affordable kit (3,800 TND)</strong> + local maintenance.</td>
+                </tr>
+                <tr>
+                  <td><span class="type-pill indirect">Indirect</span></td>
+                  <td><strong>Fixed CCTV Cameras</strong></td>
+                  <td class="text-danger">Static angles, obvious blind spots, heavy cabling costs.</td>
+                  <td class="text-success"><strong>Mobile aerial patrol</strong> eliminating 100% of blind spots.</td>
+                </tr>
+                <tr>
+                  <td><span class="type-pill indirect">Indirect</span></td>
+                  <td><strong>Human Guarding</strong></td>
+                  <td class="text-danger">Heavy recurring payroll (&gt;1,500 TND/mo), drowsiness & fatigue.</td>
+                  <td class="text-success"><strong>Constant vigilance 24/7</strong> at only 120 TND/month.</td>
+                </tr>
+                <tr>
+                  <td><span class="type-pill indirect">Indirect</span></td>
+                  <td><strong>Alarm Systems</strong></td>
+                  <td class="text-danger">High false-alarm rate, no visual context, delayed intervention.</td>
+                  <td class="text-success"><strong>Instant live video proof</strong> sent to smartphone in &lt; 3s.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 12: PART II · STRATEGIC POSITIONING
+           ========================================== -->
+      <section class="slide" id="slide-12" data-slide="12">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · POSITIONING</div>
+            <h2 class="slide-title anim-elem">Strategic Market Positioning</h2>
+            <p class="slide-subtitle anim-elem">Delivering high-tech aerial protection accessible to local Tunisian businesses</p>
+          </header>
+
+          <div class="single-card-showcase anim-elem">
+            <div class="positioning-large-statement">
+              <div class="pos-badge-large">STRATEGIC POSITIONING STATEMENT</div>
+              <blockquote class="pos-quote">
+                "Affordable mobile surveillance, installed and supported locally."
+              </blockquote>
+              <div class="pos-pillars-row">
+                <div class="pos-pillar">
+                  <strong>Affordable</strong>
+                  <span>3,800 TND turnkey entry barrier makes aerial security viable for SMEs.</span>
+                </div>
+                <div class="pos-sep">·</div>
+                <div class="pos-pillar">
+                  <strong>Mobile</strong>
+                  <span>Eliminates static blind spots through automated waypoint patrols.</span>
+                </div>
+                <div class="pos-sep">·</div>
+                <div class="pos-pillar">
+                  <strong>Local</strong>
+                  <span>100% assembled and supported in Tunisia with immediate warranty.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 13: PART II · MARKETING MIX (4P)
+           ========================================== -->
+      <section class="slide" id="slide-13" data-slide="13">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · COMMERCIAL STRATEGY</div>
+            <h2 class="slide-title anim-elem">Marketing Mix (4P Strategy)</h2>
+            <p class="slide-subtitle anim-elem">Accessible upfront hardware kit combined with high-margin recurring SaaS services</p>
+          </header>
+
+          <div class="cards-grid grid-4">
+            <!-- 4P: Product -->
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">PRODUCT</div>
+              <h3 class="card-title">SkyGuard Kit</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Security Drone:</strong> Night-vision optical gimbal.</li>
+                <li><strong>Charging Station:</strong> Weatherproof automated ground dock.</li>
+                <li><strong>Mobile App:</strong> Scheduled patrols & video alerts.</li>
+              </ul>
+            </div>
+
+            <!-- 4P: Price -->
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">PRICE</div>
+              <h3 class="card-title">Hardware + SaaS</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Turnkey Kit:</strong> 3,800 TND (one-off purchase).</li>
+                <li><strong>Monthly SaaS:</strong> 120 TND / month.</li>
+                <li><strong>Annual Value:</strong> 1,440 TND / year per active subscriber.</li>
+              </ul>
+            </div>
+
+            <!-- 4P: Place / Distribution -->
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">PLACE</div>
+              <h3 class="card-title">Direct & Partners</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Direct B2B Sales:</strong> Live twilight on-site flight demos.</li>
+                <li><strong>Certified Installers:</strong> Security integrators reselling SkyGuard.</li>
+                <li><strong>Guarding Agencies:</strong> Reseller agreements supporting night teams.</li>
+              </ul>
+            </div>
+
+            <!-- 4P: Promotion -->
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">PROMOTION</div>
+              <h3 class="card-title">B2B Traction</h3>
+              <ul class="clean-bullet-list">
+                <li><strong>Demo Videos:</strong> Live interception footage on LinkedIn.</li>
+                <li><strong>Trade Fairs:</strong> Tunisian industrial & agricultural expos.</li>
+                <li><strong>Guarding Partnerships:</strong> Joint proposals with security firms.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 14: PART II · 3-YEAR FORECAST REVENUE (DATA)
+           ========================================== -->
+      <section class="slide" id="slide-14" data-slide="14">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · FINANCIAL PROJECTIONS</div>
+            <h2 class="slide-title anim-elem">3-Year Forecast Revenue (TND)</h2>
+            <p class="slide-subtitle anim-elem">Conservative sales ramp-up paired with expanding cumulative subscriptions</p>
+          </header>
+
+          <div class="forecast-simple-layout">
+            <div class="card table-card anim-elem">
+              <table class="financial-table">
+                <thead>
+                  <tr>
+                    <th style="width: 40%;">Indicator / Year</th>
+                    <th style="width: 20%; text-align: right;">Year 1</th>
+                    <th style="width: 20%; text-align: right;">Year 2</th>
+                    <th style="width: 20%; text-align: right;">Year 3</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Kits Sold (Units)</strong></td>
+                    <td class="stat-highlight">40</td>
+                    <td class="stat-highlight">90</td>
+                    <td class="stat-highlight">160</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Average Subscribers</strong></td>
+                    <td class="stat-highlight">20</td>
+                    <td class="stat-highlight">85</td>
+                    <td class="stat-highlight">210</td>
+                  </tr>
+                  <tr>
+                    <td>Kit Sales (3,800 TND / unit)</td>
+                    <td>152,000 TND</td>
+                    <td>342,000 TND</td>
+                    <td>608,000 TND</td>
+                  </tr>
+                  <tr>
+                    <td>Subscriptions (1,440 TND / yr)</td>
+                    <td>28,800 TND</td>
+                    <td>122,400 TND</td>
+                    <td>302,400 TND</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td><strong>TOTAL REVENUE</strong></td>
+                    <td class="total-cell">180,800 TND</td>
+                    <td class="total-cell">464,400 TND</td>
+                    <td class="total-cell">910,400 TND</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-note-banner anim-elem">
+              <span><strong>Model Assumptions:</strong> Hardware kit at 3,800 TND · Annual subscription at 1,440 TND (120 TND/month) · Volumes to validate with a survey of 30 target companies.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 15: PART II · REVENUE GROWTH DYNAMICS
+           ========================================== -->
+      <section class="slide" id="slide-15" data-slide="15">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART II · GROWTH DYNAMICS</div>
+            <h2 class="slide-title anim-elem">Revenue Trajectory & Scalability</h2>
+            <p class="slide-subtitle anim-elem">Cumulative subscriptions transform hardware sales into a high-margin recurring business</p>
+          </header>
+
+          <div class="growth-dynamics-grid">
+            <!-- Animated Vertical Bar Chart -->
+            <div class="card chart-card-expanded anim-elem">
+              <div class="chart-header">
+                <div class="card-badge">ANNUAL TURNOVER BREAKDOWN (TND)</div>
+              </div>
+
+              <div class="bar-chart-visual">
+                <!-- Bar 1: Year 1 -->
+                <div class="chart-bar-group" data-year="1">
+                  <div class="bar-total-label"><span class="counter" data-target="180800">0</span> TND</div>
+                  <div class="bar-track">
+                    <div class="bar-fill bar-y1" style="height: 0%;" data-height="20%">
+                      <div class="bar-segment seg-kit" style="height: 84%;" title="Kits: 152,000 TND"></div>
+                      <div class="bar-segment seg-sub" style="height: 16%;" title="Subs: 28,800 TND"></div>
+                    </div>
+                  </div>
+                  <div class="bar-x-label">Year 1<br><small>(40 kits · 20 subs)</small></div>
+                </div>
+
+                <!-- Bar 2: Year 2 -->
+                <div class="chart-bar-group" data-year="2">
+                  <div class="bar-total-label"><span class="counter" data-target="464400">0</span> TND</div>
+                  <div class="bar-track">
+                    <div class="bar-fill bar-y2" style="height: 0%;" data-height="51%">
+                      <div class="bar-segment seg-kit" style="height: 74%;" title="Kits: 342,000 TND"></div>
+                      <div class="bar-segment seg-sub" style="height: 26%;" title="Subs: 122,400 TND"></div>
+                    </div>
+                  </div>
+                  <div class="bar-x-label">Year 2<br><small>(90 kits · 85 subs)</small></div>
+                </div>
+
+                <!-- Bar 3: Year 3 -->
+                <div class="chart-bar-group" data-year="3">
+                  <div class="bar-total-label"><span class="counter" data-target="910400">0</span> TND</div>
+                  <div class="bar-track">
+                    <div class="bar-fill bar-y3" style="height: 0%;" data-height="100%">
+                      <div class="bar-segment seg-kit" style="height: 67%;" title="Kits: 608,000 TND"></div>
+                      <div class="bar-segment seg-sub" style="height: 33%;" title="Subs: 302,400 TND"></div>
+                    </div>
+                  </div>
+                  <div class="bar-x-label">Year 3<br><small>(160 kits · 210 subs)</small></div>
+                </div>
+              </div>
+
+              <!-- Legend -->
+              <div class="chart-legend">
+                <span class="legend-item"><span class="legend-color kit-color"></span> Hardware Kit Sales</span>
+                <span class="legend-item"><span class="legend-color sub-color"></span> SaaS Subscriptions (Recurring)</span>
+              </div>
+            </div>
+
+            <!-- Clean Drivers List -->
+            <div class="card amber-top anim-elem drivers-clean-card">
+              <div class="card-badge">GROWTH DRIVERS</div>
+              <h3 class="card-title" style="margin-bottom: 24px;">Key Scalability Factors</h3>
+
+              <div class="driver-clean-item">
+                <div class="driver-bullet-icon">📈</div>
+                <div class="driver-bullet-content">
+                  <strong>Compounding SaaS Base</strong>
+                  <span>Subscriptions surge from 28.8k to 302.4k TND (10.5x growth), reaching 33% of turnover by Year 3.</span>
+                </div>
+              </div>
+
+              <div class="driver-clean-item">
+                <div class="driver-bullet-icon">🛡️</div>
+                <div class="driver-bullet-content">
+                  <strong>High Customer Retention</strong>
+                  <span>Installed hardware creates customer stickiness and stable monthly cash flows with low churn.</span>
+                </div>
+              </div>
+
+              <div class="driver-clean-item">
+                <div class="driver-bullet-icon">⚡</div>
+                <div class="driver-bullet-content">
+                  <strong>Scalable Profit Margins</strong>
+                  <span>Cloud alerts and software updates require near-zero marginal cost, generating high operational leverage.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 16: PART III · BALANCED USES AND RESOURCES
+           ========================================== -->
+      <section class="slide" id="slide-16" data-slide="16">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART III · FINANCING PLAN</div>
+            <h2 class="slide-title anim-elem">Balanced Table of Uses and Resources (TND)</h2>
+            <p class="slide-subtitle anim-elem">Prudent capitalization ensuring complete equipment, initial inventory and 3 months cash runway</p>
+          </header>
+
+          <div class="card uses-resources-card anim-elem">
+            <table class="balance-table">
+              <thead>
+                <tr>
+                  <th style="width: 32%;">Uses (Emplois)</th>
+                  <th style="width: 18%; text-align: right;">Amount (TND)</th>
+                  <th style="width: 32%;">Resources (Ressources)</th>
+                  <th style="width: 18%; text-align: right;">Amount (TND)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Prototype finalisation & flight tests</td>
+                  <td class="amount-num">25,000</td>
+                  <td>Partners' capital (Own equity)</td>
+                  <td class="amount-num">50,000</td>
+                </tr>
+                <tr>
+                  <td>Workshop equipment & assembly tools</td>
+                  <td class="amount-num">18,000</td>
+                  <td>Bank loan (5-year medium term)</td>
+                  <td class="amount-num">60,000</td>
+                </tr>
+                <tr>
+                  <td>Initial component stock (20 kits)</td>
+                  <td class="amount-num">40,000</td>
+                  <td>Innovation grant (to confirm)</td>
+                  <td class="amount-num">25,000</td>
+                </tr>
+                <tr>
+                  <td>IT equipment & software licenses</td>
+                  <td class="amount-num">7,000</td>
+                  <td>Incubator honour loan (Prêt d'honneur)</td>
+                  <td class="amount-num">15,000</td>
+                </tr>
+                <tr>
+                  <td>Setup costs & patent filing</td>
+                  <td class="amount-num">10,000</td>
+                  <td class="empty-cell">—</td>
+                  <td class="empty-cell">—</td>
+                </tr>
+                <tr>
+                  <td>Launch marketing & on-site demos</td>
+                  <td class="amount-num">15,000</td>
+                  <td class="empty-cell">—</td>
+                  <td class="empty-cell">—</td>
+                </tr>
+                <tr>
+                  <td>Starting cash reserve (3 months runway)</td>
+                  <td class="amount-num">35,000</td>
+                  <td class="empty-cell">—</td>
+                  <td class="empty-cell">—</td>
+                </tr>
+                <tr class="balance-total-row">
+                  <td><strong>TOTAL USES (Besoins)</strong></td>
+                  <td class="total-amount"><strong>150,000 TND</strong></td>
+                  <td><strong>TOTAL RESOURCES (Financement)</strong></td>
+                  <td class="total-amount"><strong>150,000 TND</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 17: PART III · CAPITAL MIX & EQUILIBRIUM
+           ========================================== -->
+      <section class="slide" id="slide-17" data-slide="17">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">PART III · CAPITAL STRUCTURE</div>
+            <h2 class="slide-title anim-elem">Financing Structure & Strict Equilibrium</h2>
+            <p class="slide-subtitle anim-elem">A robust, balanced 150,000 TND financing mix combining equity, structured debt, and grants</p>
+          </header>
+
+          <div class="cards-grid grid-3">
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">EQUITY · 33%</div>
+              <h3 class="card-title">Partners' Capital</h3>
+              <div class="mix-big-num">50,000 TND</div>
+              <p class="mix-desc">Direct equity commitment from the founders, demonstrating high skin in the game and alignment with project success.</p>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">DEBT · 40%</div>
+              <h3 class="card-title">Bank Credit (5 Years)</h3>
+              <div class="mix-big-num">60,000 TND</div>
+              <p class="mix-desc">Medium-term investment credit financing tangible equipment, production tooling, and initial hardware inventory.</p>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">GRANTS · 27%</div>
+              <h3 class="card-title">Innovation & Honour Loans</h3>
+              <div class="mix-big-num">40,000 TND</div>
+              <p class="mix-desc">25,000 TND innovation grant + 15,000 TND incubator honour loan providing essential non-dilutive leverage.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 18: CONCLUSION · NEXT STRATEGIC MILESTONES
+           ========================================== -->
+      <section class="slide" id="slide-18" data-slide="18">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">EXECUTION ROADMAP</div>
+            <h2 class="slide-title anim-elem">Immediate Strategic Milestones</h2>
+            <p class="slide-subtitle anim-elem">Three decisive operational phases leading up to commercial market launch</p>
+          </header>
+
+          <div class="cards-grid grid-3">
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">MILESTONE 1</div>
+              <h3 class="card-title">Survey & Validation</h3>
+              <ul class="clean-bullet-list">
+                <li>Survey of 30 target commercial companies to confirm pricing and volume.</li>
+                <li>Obtain initial letters of intent from logistics and warehousing managers.</li>
+                <li>Confirm regulatory flight compliance with national civil aviation authorities.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">MILESTONE 2</div>
+              <h3 class="card-title">Prototype Night Trials</h3>
+              <ul class="clean-bullet-list">
+                <li>Extensive nocturnal field trials of optical gimbal and AI motion tracking.</li>
+                <li>Stress-test autonomous precision docking in diverse wind conditions.</li>
+                <li>Finalize pilot-run assembly of the initial 20 turnkey kits.</li>
+              </ul>
+            </div>
+
+            <div class="card amber-top anim-elem">
+              <div class="card-badge">MILESTONE 3</div>
+              <h3 class="card-title">Commercial Launch</h3>
+              <ul class="clean-bullet-list">
+                <li>Deploy live twilight flight demonstrations across Greater Tunis industrial zones.</li>
+                <li>Onboard initial 40 early-adopter B2B clients in Year 1.</li>
+                <li>Activate certified installer partnerships to scale distribution.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+           SLIDE 19: CONCLUSION & JURY Q&A
+           ========================================== -->
+      <section class="slide" id="slide-19" data-slide="19">
+        <div class="slide-inner">
+          <header class="slide-header">
+            <div class="slide-breadcrumb anim-elem">CONCLUSION</div>
+            <h2 class="slide-title anim-elem">Conclusion &amp; Strategic Vision</h2>
+            <p class="slide-subtitle anim-elem">Transforming commercial perimeter security in Tunisia with autonomous aerial intelligence</p>
+          </header>
+
+          <div class="conclusion-final-layout anim-elem">
+            <div class="conclusion-para-box">
+              <p class="conclusion-para">
+                SkyGuard is more than a drone — it is a fully integrated autonomous security ecosystem built for Tunisian businesses that can no longer afford the blind spots, the costs, or the risks of conventional surveillance. By combining AI-powered aerial patrols, real-time mobile video alerts, and a self-docking charging station into an affordable <strong>3,800 TND</strong> turnkey kit with a <strong>120 TND/month</strong> subscription, we deliver a scalable and proven business model capable of reaching <strong>910,400 TND</strong> in annual revenue by Year 3. With a balanced <strong>150,000 TND</strong> financing structure and a phased national rollout strategy, SkyGuard is ready to execute.
+              </p>
+            </div>
+
+            <div class="conclusion-summary-triplet">
+              <div class="conc-summary-item">
+                <div class="conc-icon">🛡️</div>
+                <div>
+                  <strong>Proven Market Fit</strong>
+                  <p>Solves severe blind spots and high guarding costs with affordable, mobile video proof.</p>
+                </div>
+              </div>
+
+              <div class="conc-summary-item">
+                <div class="conc-icon">💼</div>
+                <div>
+                  <strong>Scalable Business Model</strong>
+                  <p>Accessible 3,800 TND hardware kit coupled with high-margin recurring SaaS subscriptions.</p>
+                </div>
+              </div>
+
+              <div class="conc-summary-item">
+                <div class="conc-icon">🚀</div>
+                <div>
+                  <strong>Ready for Execution</strong>
+                  <p>Balanced 150,000 TND financing structure and concrete 3-phase rollout roadmap.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 20: Thank You -->
+      <section class="slide" id="slide-20" data-slide="20">
+        <div class="slide-inner thankyou-layout">
+          <div class="thankyou-content anim-elem">
+            <div class="thankyou-drone-wrap">
+              <img src="assets/image-1-1.png" alt="SkyGuard Drone" class="thankyou-drone-img">
+              <div class="thankyou-radar-ring r1"></div>
+              <div class="thankyou-radar-ring r2"></div>
+            </div>
+            <div class="thankyou-badge anim-elem">AII 31-2 &nbsp;·&nbsp; Création d'Entreprise &nbsp;·&nbsp; 2026</div>
+            <h2 class="thankyou-heading anim-elem">Thank you for your attention!</h2>
+            <p class="thankyou-sub anim-elem">The SkyGuard team is ready to answer your questions.</p>
+            <div class="thankyou-divider anim-elem"></div>
+            <div class="thankyou-team anim-elem">Mustapha Merkich</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ==========================================
+       BOTTOM PERSISTENT CONTROLS & HUD
+       ========================================== -->
+  <footer id="nav-controls">
+    <div class="nav-controls-inner">
+      <!-- Previous Button -->
+      <button class="nav-btn" id="prev-btn" title="Previous Slide (← or Backspace)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>Prev</span>
+      </button>
+
+      <!-- Slide Counter -->
+      <div id="slide-indicator">
+        <span id="current-slide">1</span>
+        <span class="divider">/</span>
+        <span id="total-slides">20</span>
+      </div>
+
+      <!-- Next Button -->
+      <button class="nav-btn primary" id="next-btn" title="Next Slide (→ or Space)">
+        <span>Next</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Zoom Controls Cluster -->
+        <div class="zoom-controls-cluster" title="Zoom in / out (+ / - / 0)">
+          <button class="action-btn zoom-btn" id="zoom-out-btn" title="Zoom Out (-)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+          </button>
+          
+          <button class="action-btn zoom-indicator-btn" id="zoom-reset-btn" title="Reset Zoom (0 or R)">
+            <span id="zoom-level-text">100%</span>
+          </button>
+
+          <button class="action-btn zoom-btn" id="zoom-in-btn" title="Zoom In (+)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Speaker Notes Button -->
+        <button class="action-btn" id="notes-btn" title="Toggle Speaker Notes (N)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Notes <kbd>N</kbd></span>
+        </button>
+
+        <!-- Print / PDF Export Button -->
+        <button class="action-btn" id="print-btn" title="Export Clean PDF / Print (P or Ctrl+P)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>PDF <kbd>P</kbd></span>
+        </button>
+
+        <!-- Fullscreen Button -->
+        <button class="action-btn" id="fullscreen-btn" title="Toggle Fullscreen (F)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Zoom Toast Notification -->
+  <div id="zoom-toast" class="zoom-toast-hidden">
+    <span class="zoom-toast-icon">🔍</span>
+    <span id="zoom-toast-msg">Zoom: 100%</span>
+    <span class="zoom-toast-hint">Drag to pan · Press 0 to reset</span>
+  </div>
+
+  <!-- ==========================================
+       SPEAKER NOTES DRAWER (PRESS 'N')
+       ========================================== -->
+  <aside id="speaker-notes-modal" class="notes-hidden" aria-hidden="true">
+    <div class="notes-header">
+      <div class="notes-title-group">
+        <span class="notes-badge">SPEAKER NOTES · ORAL EXAM JURY PITCH</span>
+        <h4 id="notes-slide-title">Slide 1: Cover</h4>
+      </div>
+      <button id="close-notes-btn" title="Close notes (N)">✕</button>
+    </div>
+    <div class="notes-body">
+      <p id="notes-content">Loading speaker notes...</p>
+    </div>
+    <div class="notes-footer">
+      <span class="notes-hint">💡 Press <kbd>N</kbd> to toggle notes · <kbd>+</kbd>/<kbd>-</kbd> to zoom · <kbd>→</kbd> to advance</span>
+    </div>
+  </aside>
+
+  <!-- GSAP from CDNJS (No build step) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  
+  <!-- Presentation Script -->
+  <script src="script.js"></script>
+</body>
+</html>
